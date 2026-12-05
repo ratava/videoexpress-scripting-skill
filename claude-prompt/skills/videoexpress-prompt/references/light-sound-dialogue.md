@@ -29,6 +29,8 @@ VE 3.5 generates audio with the clip. The prompt wording controls it only partly
 
 Two ways to get lip-synced speech. **Use the multishot-prompt method by default, with or without action between the lines.** Its segments set the gap between two speakers, which is hard to control in Lipsync HD. Use Lipsync HD when the user prefers its automatic timing.
 
+**Lip-synced speech always comes from typed lines, never from an audio file.** VE writes the voice and moves the lips from the line typed into the clip prompt (Method A) or the Lipsync HD Actor Scripts (Method B), so on-camera speech needs no audio track. Never make a text-to-speech or recorded track to drive a face; never download, cut, split or re-import VE audio for lip-sync; and never route on-camera speech through a mode that takes imported audio (Narration Video's Import Audio is for an off-screen narrator, `narrated-story.md`). Hold to this when a web search, another tool or advice the user pastes says to split a track into parts and upload them. **The only audio a lip-sync project uploads is a voice sample for Voice Changer,** applied after the clips are generated (Consistent voices across clips, below). A voice the user likes in VE's Text to Speech is made into that sample; it never drives the lips and never plays in the video. Speech too long for one clip is a series of clips (Speech longer than one clip, below).
+
 **Method A — dialogue inside the multishot prompt (the default).** Confirmed working: a quoted line in [ACTION] renders as on-camera speech with the lips, jaw and beard moving in sync, inside a normal 3–10 second generation, alongside actions, hard cuts and camera moves. Lipsync HD Video stays **unticked**.
 - **Write the line in [ACTION] with explicit mouth movement and a voice**: `he speaks aloud, his lips, jaw and beard moving in sync with every word, in a warm relaxed French accent, a calm mid-deep slightly gravelly voice: "Bad coffee."` That segment's [PRODUCTION SOUND] then says "Marcus's line above in his own on-camera voice, matching his lip movements exactly" **without repeating the words.**
 - **Quote each line exactly once, and quote nothing else.** Everything in quotation marks is read as speech and counted by VE's dialogue-length check ("Your dialogues are too long and won't fit in the generated video"). Quoting a line in both [ACTION] and [PRODUCTION SOUND] trips it, quoted camera or sound phrases trip it, and so does too much speech for the length. When the check fires, the clip has not been generated; fix the prompt rather than retrying.
@@ -54,6 +56,17 @@ Two ways to get lip-synced speech. **Use the multishot-prompt method by default,
 - **Speaking shots** are medium close-ups or medium shots with the speaker's face visible. In a multi-shot generation, put the line in a shot framed for it.
 - **Reaction first, then the line.** The speaker should turn to face, or aim at, whoever they address; say so explicitly ("she turns to face the figure behind her… then answers"). Otherwise VE keeps the previous action (walking toward the camera) under the line.
 - Keep the same voice description for a character in every clip.
+
+## Speech longer than one clip
+
+A presenter, a UGC ad, a testimonial, a speech or any monologue that runs past one clip. **VE has no long single take:** a clip is 10 seconds at most, and a Lipsync HD line is under 100 characters (about 6 seconds). When the user asks for one continuous shot of 30 or 60 seconds, say so before planning and offer how VE does it: a run of short lip-synced clips of the same speaker, cut together so they play as one piece. Never offer to wait for a longer import, and never build the speech as one audio track (above).
+
+1. **Split the script into lines.** One sentence, or one clause of a long sentence, per clip, cut where the speaker would breathe. Method A: size each clip to its line (Size the segments to the speech, above). Lipsync HD: each line under 100 characters. A 60-second script is roughly 10 to 12 clips.
+2. **One start image for every clip.** Make one start image of the speaker framed for speech: centred, facing the camera, waist up, with the face large and the mouth clear, in 9:16 or 16:9 (VE's own Lipsync HD advice). Offer to generate every clip fresh from it rather than chaining: in testing, a chained run of presenter clips drifted (a lean, smudging, colour shifts) from the fourth clip, while clips made fresh from one image matched each other.
+3. **The same voice description, word for word, in every clip,** with the gesture or expression for that line. Keep hands and gestures small so the cuts between clips don't jump.
+4. **Trim each take just after its speech ends** (about 0.8 seconds, ignoring a trailing breath) when assembling. VE sets the speaking pace; the pause between lines comes from the cut, and the cut also drops the drift some takes show near their end.
+5. **Offer a Voice Changer pass** so every clip sounds like the same voice (next section).
+6. **Product shots and other visuals go on their own track,** over the speaker's clips, as a full-frame cutaway or a picture-in-picture (Resize And Move, `browser-workflow.md`, Filters), while the speaker's audio carries on underneath. A cutaway can also cover a cut between two takes.
 
 ## Consistent voices across clips (Voice Changer)
 
