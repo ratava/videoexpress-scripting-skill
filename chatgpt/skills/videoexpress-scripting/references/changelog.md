@@ -1,6 +1,13 @@
 # What's new
 
-Read on the skill's first use in a conversation, when the user says yes to a summary of what's new (SKILL.md, First use in a conversation). The current release notes are every section from the top of this file down to and including the latest x.y release (now 2.8.0): show them as a bulleted list: a short heading per version, newest first, then one short bullet per Headline and New item (a version's Fixed items can share one bullet), in plain words, Headline items first. Never fold the notes into a sentence or a parenthesis, and offer every Headline item that has a question. Don't paste this file. Older versions are on the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases).
+Read on the skill's first use in a conversation, when the user says yes to a summary of what's new (SKILL.md, First use in a conversation). The current release notes are every section from the top of this file down to and including the latest x.y release (now 2.8.1 and 2.8.0): show them as a bulleted list: a short heading per version, newest first, then one short bullet per Headline and New item (a version's Fixed items can share one bullet), in plain words, Headline items first. Never fold the notes into a sentence or a parenthesis, and offer every Headline item that has a question. Don't paste this file. Older versions are on the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases).
+
+## 2.8.1
+
+### New
+
+- **Lip-sync comes from the lines you type.** VideoExpress voices a speaking face and moves its lips from the line typed into the clip prompt or the Lipsync HD actor scripts, so on-camera speech needs no audio track. The skill never makes, cuts or uploads an audio track to drive a face, even when a web search or other advice says to split a recording into parts and upload them. The only audio a lip-sync project uploads is a voice sample for Voice Changer.
+- **Speech longer than one clip.** A presenter, a UGC ad, a testimonial or any monologue that runs past one clip is planned as a run of short lip-synced clips, each made fresh from one start image of the speaker and trimmed just after its line, then cut together to play as one piece, with an optional Voice Changer pass and product shots on their own track. VideoExpress has no long single take, so the skill says so first when you ask for one.
 
 ## 2.8.0
 

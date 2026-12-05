@@ -2,7 +2,7 @@
 name: videoexpress-prompt
 description: A question-by-question wizard that writes one paste-ready VideoExpress (VE) 3.5+ prompt, or a matched pair - a start image, a video clip, or an image plus its clip - or improves an image or clip prompt the user already has. Walks through look and style (with links to the Creative mode style catalogue), what happens, dialogue, sound, camera, light and image, and negatives, applying the same prompt rules, multishot format, styles, Consistent Character advice and lip-sync methods as the VideoExpress Scripting skill. Use when the user wants a single VideoExpress image or clip prompt, a one-off shot, or help fixing one prompt. For a multi-clip video, a script, a prompt pack, chaining across clips or operating VideoExpress in the browser, use videoexpress-scripting instead.
 metadata:
-  version: "1.4.0"
+  version: "1.4.1"
   author: Brent Wesley
 ---
 
