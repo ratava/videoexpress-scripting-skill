@@ -209,6 +209,8 @@ The returned summary gives the take's length and size (check the clip ran its pl
 
 ## Lipsync dialogue clips
 
+The dialog takes typed lines only. Lip-sync never needs an audio file: don't look for an audio import for it, and don't download, cut or upload audio for it (`light-sound-dialogue.md`, Dialogue and lipsync).
+
 1. Enter the main video prompt (the action and sound; no dialogue in it). Set the length.
 2. Tick **Lipsync HD Video**, then click the lipsync **Create Video** button. The **Create Lipsync Audio** dialog opens.
 3. In the dialog's **Video Prompt** field, describe each actor with their actions: "Actor 1 is [description, position], [action], [voice]. Actor 2 is …". This is a separate field from the main prompt, with its own `prompt` name.
@@ -227,7 +229,7 @@ The format: `narrated-story.md`. Tested with VE's own Text to Speech.
    - **Text to Speech** (VE's own): Language (146), Voice (for example Andrew Multilingual), Emotions, Speed, Pitch, and a text box of **120 characters**. Type the line (typing registers; check the counter), click **Import Speech** and wait for the waveform and its duration. Keep the same language, voice and settings for every line.
    - **CloneVoice.ai**: Category (Cloned or System), Language, Voice, Boost Similarity, Auto translate, text box. Only when the user owns CloneVoice and has added its API key in VE's settings; untested here.
    - **Voice Recording**: Record and Stop, for the user's own voice.
-   - **Import Audio**: select an audio file; **10 seconds at most**.
+   - **Import Audio**: select an audio file; **10 seconds at most**. For a narrator's own recording only; never a way to lip-sync an on-camera speaker.
 4. Click **Create Narration Video**. The dialog closes and the generator stays open with its references, so prepare the next scene while this one renders.
 5. The library tile's title is VE's rewrite of the video prompt, not the typed text (it starts, for example, "A wide side-on 2D shot…"), so record each scene's submission order and match tiles by thumbnail and order.
 
@@ -245,7 +247,7 @@ When and why: `light-sound-dialogue.md`, Consistent voices across clips. Every c
 
 **VE text to speech:** the same panel → **Text to Speech** (the first option): pick the language and voice, enter a few sentences (10–15 s of speech), generate, and use the audio as the sample.
 
-**Audio Cutter** (right sidebar, bottom), for a long uploaded recording:
+**Audio Cutter** (right sidebar, bottom), for a long uploaded recording that will become a voice sample. Never use it to cut speech into parts for lip-sync:
 1. Click **select** in "Please select an audio file". In the folder picker, **single-click** a folder to open it (a double-click closes the picker), click the file, then **Choose**. A player shows its length.
 2. Set **Duration** (seconds per part; the box allows up to 30). The dialog says equal parts, but it cuts fixed-length parts: a file a little over 60 s at 30 gives two 30 s parts plus a fraction-of-a-second tail.
 3. Click **Split Audio**. The dialog closes when done (about 10 s for a minute of audio) with no message. The parts appear in the source file's folder as `<name> (part N of M)`.
