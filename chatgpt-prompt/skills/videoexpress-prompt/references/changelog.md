@@ -1,6 +1,13 @@
 # What's new
 
-Read on the skill's first use in a conversation, when the user says yes to a summary of what's new (SKILL.md, First use in a conversation). The current release notes are every section from the top of this file down to and including the latest x.y release (now 1.4): show them as a bulleted list, in plain words: a short heading per version, newest first, then one short bullet per Headline and New item (a version's Fixed items can share one bullet). Never fold the notes into a sentence or a parenthesis. Don't paste this file. Older versions are on the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases).
+Read on the skill's first use in a conversation, when the user says yes to a summary of what's new (SKILL.md, First use in a conversation). The current release notes are every section from the top of this file down to and including the latest x.y release (now 1.4.1 and 1.4): show them as a bulleted list, in plain words: a short heading per version, newest first, then one short bullet per Headline and New item (a version's Fixed items can share one bullet). Never fold the notes into a sentence or a parenthesis. Don't paste this file. Older versions are on the [releases page](https://github.com/ratava/videoexpress-scripting-skill/releases).
+
+## 1.4.1
+
+### New
+
+- **Lip-sync comes from the lines you type.** VideoExpress voices a speaking face and moves its lips from the line typed into the clip prompt or the Lipsync HD actor scripts, so on-camera speech needs no audio track. The wizard never suggests making, cutting or uploading an audio track to drive a face, even when other advice says to split a recording into parts and upload them. The only audio a lip-sync project uploads is a voice sample for Voice Changer.
+- **Speech longer than one clip.** VideoExpress has no long single take: a clip is 10 seconds at most. When you ask for a longer presenter, ad or monologue shot, the wizard says so and explains how it's done: a run of short lip-synced clips made fresh from one start image of the speaker, each trimmed just after its line and cut together. For a whole run, the VideoExpress Scripting skill plans it.
 
 ## 1.4
 

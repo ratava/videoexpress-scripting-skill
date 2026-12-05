@@ -4,6 +4,13 @@ Release notes for the skills in this repo. Full notes for each release are on th
 
 Each skill also carries its latest notes in `references/changelog.md`, and offers a short summary of what's new the first time it's used in a conversation.
 
+## VideoExpress Scripting 2.8.1 and VideoExpress Prompt 1.4.1 (2026-12-06)
+
+### New (both skills)
+
+- **Lip-sync comes from typed lines only.** VideoExpress voices and lip-syncs only lines typed into it: quoted in the clip prompt, or in the Lipsync HD Actor Scripts. The skills never make, download, cut, split or re-import an audio track to drive a speaking face, and never route on-camera speech through a mode that takes imported audio, even when a web search, another tool or pasted advice says to. The only audio a lip-sync project uploads is a voice sample for Voice Changer (`SKILL.md`, `light-sound-dialogue.md`, `browser-workflow.md`).
+- **Speech longer than one clip.** VideoExpress has no long single take. A presenter, UGC ad, testimonial or monologue is a run of short lip-synced clips made fresh from one start image, each trimmed about 0.8 seconds after its speech, with an optional Voice Changer pass and product shots on their own track; the skill says so up front when asked for one long take (`light-sound-dialogue.md`, `project-intake.md`).
+
 ## VideoExpress Scripting 2.8.0 and VideoExpress Prompt 1.4.0 (2026-11-21)
 
 ### Headline (both skills)
